@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PaperKit — desk papers, browser-local</title>
+<meta name="description" content="A free, browser-local document builder for study sheets, resumes, letters, invoices and PDF tools. Nothing leaves your device.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">Paper<span>Kit</span></div>
+  <div class="tag">desk papers · nothing leaves your device</div>
+  <div class="spacer"></div>
+  <button class="btn ghost" id="docsBtn" style="display:none">Documents</button>
+  <button class="btn ghost" id="toolsBtn">PDF tools</button>
+</header>
+<div class="layout">
+  <nav class="docs" id="nav"></nav>
+  <aside class="form" id="formPane">
+    <h2 id="formTitle"></h2>
+    <div class="hint" id="formHint"></div>
+    <div id="fields"></div>
+    <div class="actions">
+      <button class="btn primary" id="printBtn">Print / Save PDF</button>
+      <button class="btn ghost" id="docxBtn">Download DOCX</button>
+      <button class="btn ghost" id="clearBtn">Clear</button>
+    </div>
+  </aside>
+  <main class="preview" id="previewPane">
+    <div class="sheetwrap"><div class="sheet" id="printzone"></div></div>
+    <footer class="note">Everything runs in this browser — no account, no upload, works offline once loaded. Print gives a clean PDF; drafts stay in this browser's storage.</footer>
+  </main>
+  <main class="preview" id="toolsPane" hidden>
+    <div class="toolsgrid" id="toolsgrid"></div>
+    <footer class="note">PDF tools also run entirely in your browser; files never leave the device.</footer>
+  </main>
+</div>
+<script src="./vendor/pdf-lib.min.js"></script>
+<script src="./vendor/pdf.min.js"></script>
+<script src="templates.js"></script>
+<script src="tools.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
